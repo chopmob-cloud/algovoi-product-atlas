@@ -75,3 +75,11 @@ python scripts/build_atlas.py
 ## Licence
 
 Apache-2.0 (documentation). The products themselves carry their own licences — Apache-2.0 for the open estate, BUSL-1.1 / commercial for the licensed engines; see each repo.
+
+## Related
+
+<!-- related:begin -->
+- [`chopmob-cloud.github.io`](https://github.com/chopmob-cloud/chopmob-cloud.github.io): the AlgoVoi substrate hub
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+- [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
+<!-- related:end -->
