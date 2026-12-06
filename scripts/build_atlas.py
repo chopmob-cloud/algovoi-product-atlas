@@ -83,6 +83,7 @@ LAYER_MAP = {
     "avm-hbar-bridge-relayer":"settlement", "avm-wormhole-ntt-relayer":"settlement",
     "avm-algovoi-falcon":"settlement", "avm-effectproof":"settlement",
     "algovoi-consensus-blocklist":"settlement", "algovoi-multi-chain-wallet-auth":"settlement",
+    "algovoi-bubble":"conform",
     "AlgoVoi-Platform-Adapters":"protocols", "AlgoVoi-MCP-Server":"protocols",
     "algovoi-a2a-glink":"protocols", "algovoi-compliance-gate-a2a":"protocols",
     "elizaos-plugin-algovoi":"protocols", "use-wallet-algovoi":"protocols",
@@ -131,6 +132,10 @@ OVERRIDES = {
     "substrate-comparisons": ["conformance","jcs"],
     "algovoi-recurr": ["receipts","gateway"],
     "avm-effectproof": ["settlement","verify"],
+    # PQC sandbox reference framework: its own description names PQC, conformance
+    # vectors, CAVP KAT and mutation harness. Curated to those two elements so the
+    # "self-verifying" wording does not pull it into the offline-audit element family.
+    "algovoi-bubble": ["pqc","conformance"],
 }
 
 def classify(name, desc):

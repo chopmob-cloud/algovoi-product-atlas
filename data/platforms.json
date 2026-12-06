@@ -1,5 +1,5 @@
 {
-  "probed": "2026-11-26",
+  "probed": "2026-12-06",
   "method": "urllib GET, 25s timeout, Mozilla UA; http=None means no response",
   "surfaces": [
     {

@@ -1,14 +1,14 @@
 # Subject index — every documented AlgoVoi subject
 
-Derived from the live docs corpus at [docs.algovoi.co.uk](https://docs.algovoi.co.uk) on 2026-11-26: **172 subjects** across **12 groups**.
+Derived from the live docs corpus at [docs.algovoi.co.uk](https://docs.algovoi.co.uk) on 2026-12-06: **173 subjects** across **12 groups**.
 
 Each row is a documented subject and where to read it. For *which products implement a subject*, use [`overlap.md`](overlap.md); for *products by layer*, see [`products.md`](products.md).
 
 | | |
 |---|---|
-| Subjects documented | 172 |
+| Subjects documented | 173 |
 | Groups | 12 |
-| Reachable from site navigation | 172 |
+| Reachable from site navigation | 173 |
 | Live product repos (public) | see [`products.md`](products.md) |
 
 ## Start here
@@ -128,7 +128,7 @@ Each row is a documented subject and where to read it. For *which products imple
 |---|---|
 | [Composite Trust Query Response Format](https://docs.algovoi.co.uk/composite-trust-query) | AlgoVoi authored verifier side response format for agentic payment audit chains: a closed four element trust verdict enumeration under JCS RFC 8785. |
 | [Agent Session Authentication](https://docs.algovoi.co.uk/agent-session-auth) | Exchange an ATB ZKP certificate or a federation token for a short lived HMAC session JWT with an embedded spend cap, used across all payment routes. |
-| [Agent Trust Bench](https://docs.algovoi.co.uk/agent-trust-bench) | Open agentic payment security test suite: run 187 adversarial x402 profiles against your AI agent. Free, provider neutral, no AlgoVoi account requi… |
+| [Agent Trust Bench](https://docs.algovoi.co.uk/agent-trust-bench) | Open agentic payment security test suite: run 202 adversarial x402 profiles against your AI agent. Free, provider neutral, no AlgoVoi account requi… |
 | [Operator Control Panel](https://docs.algovoi.co.uk/operator-control-panel) | The operator console for a self hosted AlgoVoi Payment Rails deployment: merchants, payments, refunds, invoices, API keys, compliance and an audit… |
 | [Plug a product into the Command Center](https://docs.algovoi.co.uk/command-center-products) | Any product with a health endpoint joins the Command Center live service bridge with one set of environment variables, and self registers on boot. |
 | [Crypto-Agility](https://docs.algovoi.co.uk/crypto-agility) | Migrate a signing and encryption estate from classical to post quantum with provable continuity: classify keys, hybrid sign, re-attest evidence for… |
@@ -246,10 +246,11 @@ Each row is a documented subject and where to read it. For *which products imple
 
 ## Corpus and provenance
 
-16 subjects.
+17 subjects.
 
 | Subject | What it covers |
 |---|---|
+| [The AlgoVoi overview](https://docs.algovoi.co.uk/overview) | The whole AlgoVoi estate in one document: the stack and its layers, the public products that build it, every documented subject, and the live platf… |
 | [Protocols and chains](https://docs.algovoi.co.uk/protocols-and-chains) | The agent payment protocols AlgoVoi implements, x402, MPP, AP2, A2A and Solana Actions, and every chain it settles on with asset IDs and binding. |
 | [Chain-agnostic agent payment negotiation](https://docs.algovoi.co.uk/chain-agnostic-negotiation) | Agents that speak different chains negotiate a shared settlement lane, then pay from their own wallet. No account. Twelve mainnet chains across x40… |
 | [Signed-Token Anchoring](https://docs.algovoi.co.uk/signed-token-anchoring) | Which bytes you hash when anchoring a signed receipt: anchor the raw signed JWS or SD-JWT bytes, never a re-canonicalised decoded payload. |
