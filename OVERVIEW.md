@@ -2,13 +2,13 @@
 
 One document covering the whole estate: the stack, the products that build it, the subjects it documents, and the surfaces it runs on. Read this first; every other page is a detail of something named here.
 
-*Built 2026-12-06 from live sources — 71 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
+*Built 2026-12-19 from live sources — 73 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
 
 ## At a glance
 
 | | Count | What it is |
 |---|---|---|
-| Products | 71 | Public, live, non-fork repos in the estate |
+| Products | 73 | Public, live, non-fork repos in the estate |
 | Architectural layers | 10 | L0 substrate → L8 platform, plus meta |
 | Shared elements | 12 | The cross-cutting spine every product binds to |
 | Documented subjects | 173 | Pages on the documentation site |
@@ -43,7 +43,7 @@ The overlap is the product: the same canonical bytes, references and receipts se
 | **L6 · Settlement & chain rails (AVM)** | Algorand/Voi settlement, state proofs, bridges, wallet auth | 12 |
 | **L7 · Protocol adapters & integrations** | AP2 / x402 / MPP / A2A adapters and the MCP tool surface | 9 |
 | **L8 · Platform & gateway** | The hosted gateway, pay rail, platform and secure hub | 2 |
-| **Meta · profile, hub & docs** | Organisation profile, hub and documentation repos | 10 |
+| **Meta · profile, hub & docs** | Organisation profile, hub and documentation repos | 12 |
 
 ## The shared elements — what every product binds to
 
@@ -55,10 +55,10 @@ These are the cross-cutting concerns. A product's row in the overlap matrix says
 | Content-addressed references | 10 | Deterministic SHA-256-over-JCS identifiers (action_ref, card_ref, task_ref, artifact_ref, delegation/journey/revocation refs) |
 | RFC 9421 HTTP signatures + RFC 9530 Content-Digest | 12 | HTTP Message Signatures and Content-Digest |
 | Post-quantum cryptography | 11 | ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hybrid |
-| Payment-lifecycle receipt / evidence formats | 20 | payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query |
+| Payment-lifecycle receipt / evidence formats | 22 | payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query |
 | Keystone composition (L2) / Fabric spine | 11 | The Keystone SDK and the algovoi-fabric composition spine: bind authority -> policy -> decision -> delegation -> outcome into one tamper-evident, fail-closed chain |
-| Cross-language conformance / cross-validation | 21 | Signed, byte-for-byte conformance batteries across independent implementations |
-| Offline third-party verification / audit | 29 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
+| Cross-language conformance / cross-validation | 23 | Signed, byte-for-byte conformance batteries across independent implementations |
+| Offline third-party verification / audit | 31 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
 | Key identity / DID / credential binding | 4 | did:key / did:web resolution, key-to-credential binding (RFC 9421), key hygiene / primality soundness, rotation lineage |
 | On-chain settlement / state proofs / bridges (AVM) | 14 | Algorand & Voi mesh settlement receipts argued from state proofs, portable proofpacks, mainnet bridges, consensus blocklist, multi-chain wallet auth |
 | Agent payment protocols (AP2 / ACP / x402 / MPP / A2A) | 18 | Adapters and reference implementations for the agent-payment protocols: AP2 mandates, ACP checkout, x402 paid HTTP, MPP, A2A message/artifact/task refs, MCP tool surface |
@@ -161,13 +161,13 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 ### L3 · Keystone composition — 4
 
 - **[algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric)** — Security composition core for agentic commerce: tamper-evident, fail-closed, offline-verifiable keystone chains binding authority, policy, decision, execution and settlement. Apache-2.0.
-  - Elements: `jcs` `refs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `protocols` · Python · last push 2026-12-02
+  - Elements: `jcs` `refs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `protocols` · Python · last push 2026-12-18
 - **[algovoi-keystone](https://github.com/chopmob-cloud/algovoi-keystone)** — The Keystone SDK (L2) on the AlgoVoi substrate (L1): build, govern, run and verify agent actions. Apache-2.0.
   - Elements: `jcs` `refs` `keystone` `verify` · Python · last push 2026-12-02
 - **[algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias)** — Keystone L2 alias layering over the RFC 8785 JCS substrate: resolve @aliases to concrete refs, then canonicalize. Offline-verifiable conformance twins (Python + Node).
   - Elements: `jcs` `keystone` `conformance` `verify` · Python · last push 2026-12-02
 - **[AlgoVoi-Keystone-Connectors](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors)** — AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (Apache-2.0)
-  - Elements: `keystone` · Python · last push 2026-12-02
+  - Elements: `keystone` · Python · last push 2026-12-09
 
 ### L4 · Verification & audit — 5
 
@@ -185,11 +185,11 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 ### L5 · Conformance & cross-validation — 6
 
 - **[algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble)** — Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.
-  - Elements: `pqc` `conformance` · Python · last push 2026-12-06
+  - Elements: `pqc` `conformance` · Python · last push 2026-12-19
 - **[algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness)** — AlgoVoi x Crest joint conformance harness (joint-harness-v0). AlgoVoi-authored; Crest contributed a service-trust conformance vector.
   - Elements: `conformance` · Python · last push 2026-12-02
 - **[algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors)** — Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets. Cross-validated across ten independent JCS implementations in ten languages.
-  - Elements: `jcs` `conformance` `protocols` · Python · last push 2026-12-02
+  - Elements: `jcs` `conformance` `protocols` · Python · last push 2026-12-12
 - **[algovoi-rfc9421-conformance](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance)** — Signed, cross-language conformance battery for RFC 9421 HTTP Message Signatures (Python, TypeScript, Rust, Go), byte-for-byte.
   - Elements: `rfc9421` `conformance` · Python · last push 2026-12-02
 - **[algovoi-ube](https://github.com/chopmob-cloud/algovoi-ube)** — Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
@@ -233,13 +233,13 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[algovoi-compliance-gate-a2a](https://github.com/chopmob-cloud/algovoi-compliance-gate-a2a)** — Open, A2A-interoperable AlgoVoi Compliance Gate: a no-PII, geo-bound seven-field Compliance Receipt mapped to A2A Payment and Cart Mandate primitives. Receipt format and method, Apache-2.0.
   - Elements: `receipts` `protocols` · Python · last push 2026-12-02
 - **[AlgoVoi-MCP-Server](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server)** — MCP server exposing AlgoVoi payment tools to Claude Desktop, Claude Code, Cursor and Windsurf — npm + PyPI
-  - Elements: `receipts` `protocols` `gateway` · Python · last push 2026-12-06
+  - Elements: `receipts` `protocols` `gateway` · Python · last push 2026-12-18
 - **[AlgoVoi-Platform-Adapters](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters)** — AlgoVoi apps & adapters — ecommerce, marketplace, AI-agent, and no-code integrations for the AlgoVoi x402 multi-chain payment gateway. Apache-2.0.
   - Elements: `protocols` `gateway` · Python · last push 2026-12-02
 - **[algovoi-recurr](https://github.com/chopmob-cloud/algovoi-recurr)** — Open format and method for AlgoVoi Recurr Tier 2 standing authorities: a recurring, capped, revocable on-chain payment authorisation, signed, disclosed and revoked. Apache-2.0, Python and Node.
   - Elements: `receipts` `gateway` · Python · last push 2026-12-02
 - **[algovoi-reference-agent](https://github.com/chopmob-cloud/algovoi-reference-agent)** — Apache 2.0 reference implementation of an agent that emits an AlgoVoi settlement-attestation-v1 receipt for a Base chain transaction. Composes algovoi-substrate + algovoi-settlement-attestation. Byte-deterministic against algovoi-jcs-conformance-vectors.
-  - Elements: `receipts` `settlement` `protocols` · Python · last push 2026-12-02
+  - Elements: `receipts` `settlement` `protocols` · Python · last push 2026-12-06
 - **[elizaos-plugin-algovoi](https://github.com/chopmob-cloud/elizaos-plugin-algovoi)** — Multi-chain agent-to-agent (A2A) crypto payments for ElizaOS — Algorand, VOI, Hedera, Stellar, Base, Solana, Tempo via the AlgoVoi A2A gateway.
   - Elements: `protocols` `gateway` · TypeScript · last push 2026-12-02
 - **[use-wallet-algovoi](https://github.com/chopmob-cloud/use-wallet-algovoi)** — AlgoVoi wallet adapter for @txnlab/use-wallet v5
@@ -250,24 +250,28 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform)** — AlgoVoi Platform: payment rails, verifiable compliance estate and the post-quantum substrate they share. Free production use under BUSL-1.1; licence keys issued free.
   - Elements: `pqc` `receipts` `settlement` `protocols` `gateway` · Python · last push 2026-12-02
 - **[algovoi-secure-hub](https://github.com/chopmob-cloud/algovoi-secure-hub)** — Universal substrate-neutral AlgoVoi security and trust hub
-  - Elements: `gateway` · Python · last push 2026-12-02
+  - Elements: `gateway` · Python · last push 2026-12-18
 
-### Meta · profile, hub & docs — 10
+### Meta · profile, hub & docs — 12
 
 - **[.github](https://github.com/chopmob-cloud/.github)** — AlgoVoi organization profile
 - **[algovoi-advisories](https://github.com/chopmob-cloud/algovoi-advisories)** — Public security advisories for AlgoVoi software and services
 - **[algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard)** — The budget your agent can't raise: human-signed spend mandates with offline-verifiable receipts, plus a pluggable AI/human/file/fuzz red team.
-  - Elements: `receipts` `verify` · Python · last push 2026-12-02
+  - Elements: `receipts` `verify` · Python · last push 2026-12-18
+- **[algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+  - Elements: `receipts` `conformance` `verify` · Go · last push 2026-12-18
+- **[algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Rust port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+  - Elements: `receipts` `conformance` `verify` · Rust · last push 2026-12-19
 - **[algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. TypeScript port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
-  - Elements: `receipts` `conformance` `verify` · TypeScript · last push 2026-12-02
+  - Elements: `receipts` `conformance` `verify` · TypeScript · last push 2026-12-17
 - **[algovoi-agent-trust-bench](https://github.com/chopmob-cloud/algovoi-agent-trust-bench)** — Open agentic payment security test suite for x402 agents: adversarial profiles, a client runner, an MCP server and a published coverage map. Provider-neutral, free to use.
-  - Elements: `protocols` · Python · last push 2026-12-02
+  - Elements: `protocols` · Python · last push 2026-12-06
 - **[algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk)** — Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains and agent passports offline (RFC 8785 JCS + SHA-256).
   - Elements: `jcs` `keystone` `verify` · — · last push 2026-12-02
 - **[algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)** — Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-  - Elements: `jcs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `gateway` · Python · last push 2026-12-02
+  - Elements: `jcs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `gateway` · Python · last push 2026-12-06
 - **[algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)** — Stateless WAF for A2A agent gateways: payload refusal, per-caller behavioural scoring, object-level authorisation. Apache-2.0.
-  - Elements: `protocols` `gateway` · Python · last push 2026-12-02
+  - Elements: `protocols` `gateway` · Python · last push 2026-12-13
 - **[chopmob-cloud](https://github.com/chopmob-cloud/chopmob-cloud)** — The open substrate for agentic payments. Built so others could use it.
 - **[chopmob-cloud.github.io](https://github.com/chopmob-cloud/chopmob-cloud.github.io)** — AlgoVoi substrate hub
 
@@ -305,9 +309,9 @@ Upstream fix: agent-trust-bench (single source of truth for the profile count, s
 
 ## Provenance
 
-- Repo inventory: `gh repo list chopmob-cloud`, snapshot refreshed 2026-12-06 (`data/repos.snapshot.json`).
-- Product and element counts: `scripts/build_atlas.py` over that snapshot (2026-12-06).
-- Subject list and group coverage: `scripts/build_subjects.py` against the live `https://docs.algovoi.co.uk/llms.txt` and the site's `docs.json` navigation (2026-12-06).
+- Repo inventory: `gh repo list chopmob-cloud`, snapshot refreshed 2026-12-19 (`data/repos.snapshot.json`).
+- Product and element counts: `scripts/build_atlas.py` over that snapshot (2026-12-19).
+- Subject list and group coverage: `scripts/build_subjects.py` against the live `https://docs.algovoi.co.uk/llms.txt` and the site's `docs.json` navigation (2026-12-19).
 - Platform statuses: `scripts/probe_platforms.py`, HTTP probed 2026-12-06 (`data/platforms.json`).
 - The product→element overlap is **derived** from each repo's name and GitHub description by transparent keyword rules plus curated overrides. It is a map, not a conformance claim: verify the specific repo before relying on a cell.
 - Counts of chains, protocols and tools are **not** restated here. The documentation pages that own those numbers state them, and this document links to those pages, because a number restated in two places drifts.

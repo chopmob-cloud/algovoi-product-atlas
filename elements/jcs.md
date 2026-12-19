@@ -11,14 +11,14 @@ RFC 8785 JSON Canonicalization Scheme. One deterministic byte form for a JSON ob
 | [AlgoVoi-A2A-Task](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier) | L4 · Verification & audit | Python | 2026-12-02 |
 | [algovoi-delegation-ref](https://github.com/chopmob-cloud/algovoi-delegation-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
-| [algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
+| [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric) | L3 · Keystone composition (flagship) | Python | 2026-12-18 |
+| [algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors) | L5 · Conformance & cross-validation | Python | 2026-12-12 |
 | [algovoi-journey-ref](https://github.com/chopmob-cloud/algovoi-journey-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-keystone](https://github.com/chopmob-cloud/algovoi-keystone) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | Meta · profile, hub & docs | — | 2026-12-02 |
 | [algovoi-pef](https://github.com/chopmob-cloud/algovoi-pef) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-02 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-06 |
 | [algovoi-revocation-ref](https://github.com/chopmob-cloud/algovoi-revocation-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-substrate](https://github.com/chopmob-cloud/algovoi-substrate) | L0 · Substrate & canonicalisation | Python | 2026-12-02 |
 | [algovoi-substrate-pqc](https://github.com/chopmob-cloud/algovoi-substrate-pqc) | L0 · Substrate & canonicalisation | Python | 2026-12-02 |

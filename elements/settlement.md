@@ -9,7 +9,7 @@ Algorand & Voi mesh settlement receipts argued from state proofs, portable proof
 | [algovoi-consensus-blocklist](https://github.com/chopmob-cloud/algovoi-consensus-blocklist) | L6 · Settlement & chain rails (AVM) | Python | 2026-12-02 |
 | [algovoi-multi-chain-wallet-auth](https://github.com/chopmob-cloud/algovoi-multi-chain-wallet-auth) | L6 · Settlement & chain rails (AVM) | Python | 2026-12-02 |
 | [algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform) | L8 · Platform & gateway | Python | 2026-12-02 |
-| [algovoi-reference-agent](https://github.com/chopmob-cloud/algovoi-reference-agent) | L7 · Protocol adapters & integrations | Python | 2026-12-02 |
+| [algovoi-reference-agent](https://github.com/chopmob-cloud/algovoi-reference-agent) | L7 · Protocol adapters & integrations | Python | 2026-12-06 |
 | [avm-ac2](https://github.com/chopmob-cloud/avm-ac2) | L6 · Settlement & chain rails (AVM) | Python | 2026-12-02 |
 | [avm-algo-voi-bridge](https://github.com/chopmob-cloud/avm-algo-voi-bridge) | L6 · Settlement & chain rails (AVM) | — | 2026-12-02 |
 | [avm-algovoi-falcon](https://github.com/chopmob-cloud/avm-algovoi-falcon) | L6 · Settlement & chain rails (AVM) | C | 2026-12-02 |

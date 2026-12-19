@@ -1,6 +1,6 @@
 # Product × key-element overlap matrix
 
-71 products × 12 elements, 2026-12-06. `●` = the product implements or depends on the element (derived from its description/name; see [method](README.md#provenance--method)).
+73 products × 12 elements, 2026-12-19. `●` = the product implements or depends on the element (derived from its description/name; see [method](README.md#provenance--method)).
 
 Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `conformance` · `verify` · `keyid` · `settlement` · `protocols` · `gateway`
 
@@ -70,6 +70,8 @@ Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `c
 | [.github](https://github.com/chopmob-cloud/.github) | · | · | · | · | · | · | · | · | · | · | · | · |
 | [algovoi-advisories](https://github.com/chopmob-cloud/algovoi-advisories) | · | · | · | · | · | · | · | · | · | · | · | · |
 | [algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard) | · | · | · | · | ● | · | · | ● | · | · | · | · |
+| [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | · | · | · | · | ● | · | ● | ● | · | · | · | · |
+| [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | · | · | · | · | ● | · | ● | ● | · | · | · | · |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | · | · | · | · | ● | · | ● | ● | · | · | · | · |
 | [algovoi-agent-trust-bench](https://github.com/chopmob-cloud/algovoi-agent-trust-bench) | · | · | · | · | · | · | · | · | · | · | ● | · |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | ● | · | · | · | · | ● | · | ● | · | · | · | · |
@@ -86,10 +88,10 @@ Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `c
 | [Content-addressed references](elements/refs.md) | 10 |
 | [RFC 9421 HTTP signatures + RFC 9530 Content-Digest](elements/rfc9421.md) | 12 |
 | [Post-quantum cryptography](elements/pqc.md) | 11 |
-| [Payment-lifecycle receipt / evidence formats](elements/receipts.md) | 20 |
+| [Payment-lifecycle receipt / evidence formats](elements/receipts.md) | 22 |
 | [Keystone composition (L2) / Fabric spine](elements/keystone.md) | 11 |
-| [Cross-language conformance / cross-validation](elements/conformance.md) | 21 |
-| [Offline third-party verification / audit](elements/verify.md) | 29 |
+| [Cross-language conformance / cross-validation](elements/conformance.md) | 23 |
+| [Offline third-party verification / audit](elements/verify.md) | 31 |
 | [Key identity / DID / credential binding](elements/keyid.md) | 4 |
 | [On-chain settlement / state proofs / bridges (AVM)](elements/settlement.md) | 14 |
 | [Agent payment protocols (AP2 / ACP / x402 / MPP / A2A)](elements/protocols.md) | 18 |

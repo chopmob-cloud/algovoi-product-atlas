@@ -1,6 +1,6 @@
 # Product catalogue (by architectural layer)
 
-All 71 public AlgoVoi product repos, 2026-12-06. Descriptions quoted from GitHub.
+All 73 public AlgoVoi product repos, 2026-12-19. Descriptions quoted from GitHub.
 
 Element tags link to the [key elements](README.md#the-key-elements); see [overlap.md](overlap.md) for the full matrix.
 
@@ -137,7 +137,7 @@ Cryptographic verifier for AlgoVoi webhook signatures (v1 HMAC-SHA256 + v2 HKDF-
 
 ### [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric)
 Security composition core for agentic commerce: tamper-evident, fail-closed, offline-verifiable keystone chains binding authority, policy, decision, execution and settlement. Apache-2.0.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-18
 - **Elements:** [`jcs`](elements/jcs.md) [`refs`](elements/refs.md) [`rfc9421`](elements/rfc9421.md) [`pqc`](elements/pqc.md) [`receipts`](elements/receipts.md) [`keystone`](elements/keystone.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md) [`protocols`](elements/protocols.md)
 
 ### [algovoi-keystone](https://github.com/chopmob-cloud/algovoi-keystone)
@@ -152,7 +152,7 @@ Keystone L2 alias layering over the RFC 8785 JCS substrate: resolve @aliases to 
 
 ### [AlgoVoi-Keystone-Connectors](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors)
 AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (Apache-2.0)
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-09
 - **Elements:** [`keystone`](elements/keystone.md)
 
 ## L4 · Verification & audit
@@ -190,7 +190,7 @@ Don't trust AlgoVoi, verify us: 5-minute offline, post-quantum proof that AlgoVo
 
 ### [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble)
 Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.
-- **Language:** Python · **Last push:** 2026-12-06
+- **Language:** Python · **Last push:** 2026-12-19
 - **Elements:** [`pqc`](elements/pqc.md) [`conformance`](elements/conformance.md)
 
 ### [algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness)
@@ -200,7 +200,7 @@ AlgoVoi x Crest joint conformance harness (joint-harness-v0). AlgoVoi-authored; 
 
 ### [algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors)
 Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets. Cross-validated across ten independent JCS implementations in ten languages.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-12
 - **Elements:** [`jcs`](elements/jcs.md) [`conformance`](elements/conformance.md) [`protocols`](elements/protocols.md)
 
 ### [algovoi-rfc9421-conformance](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance)
@@ -303,7 +303,7 @@ Open, A2A-interoperable AlgoVoi Compliance Gate: a no-PII, geo-bound seven-field
 
 ### [AlgoVoi-MCP-Server](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server)
 MCP server exposing AlgoVoi payment tools to Claude Desktop, Claude Code, Cursor and Windsurf — npm + PyPI
-- **Language:** Python · **Last push:** 2026-12-06
+- **Language:** Python · **Last push:** 2026-12-18
 - **Elements:** [`receipts`](elements/receipts.md) [`protocols`](elements/protocols.md) [`gateway`](elements/gateway.md)
 
 ### [AlgoVoi-Platform-Adapters](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters)
@@ -318,7 +318,7 @@ Open format and method for AlgoVoi Recurr Tier 2 standing authorities: a recurri
 
 ### [algovoi-reference-agent](https://github.com/chopmob-cloud/algovoi-reference-agent)
 Apache 2.0 reference implementation of an agent that emits an AlgoVoi settlement-attestation-v1 receipt for a Base chain transaction. Composes algovoi-substrate + algovoi-settlement-attestation. Byte-deterministic against algovoi-jcs-conformance-vectors.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-06
 - **Elements:** [`receipts`](elements/receipts.md) [`settlement`](elements/settlement.md) [`protocols`](elements/protocols.md)
 
 ### [elizaos-plugin-algovoi](https://github.com/chopmob-cloud/elizaos-plugin-algovoi)
@@ -342,12 +342,12 @@ AlgoVoi Platform: payment rails, verifiable compliance estate and the post-quant
 
 ### [algovoi-secure-hub](https://github.com/chopmob-cloud/algovoi-secure-hub)
 Universal substrate-neutral AlgoVoi security and trust hub
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-18
 - **Elements:** [`gateway`](elements/gateway.md)
 
 ## Meta · profile, hub & docs
 
-10 repos.
+12 repos.
 
 ### [.github](https://github.com/chopmob-cloud/.github)
 AlgoVoi organization profile
@@ -356,22 +356,32 @@ AlgoVoi organization profile
 
 ### [algovoi-advisories](https://github.com/chopmob-cloud/algovoi-advisories)
 Public security advisories for AlgoVoi software and services
-- **Language:** — · **Last push:** 2026-12-02
+- **Language:** — · **Last push:** 2026-12-17
 - **Elements:** _(no element tags derived)_
 
 ### [algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard)
 The budget your agent can't raise: human-signed spend mandates with offline-verifiable receipts, plus a pluggable AI/human/file/fuzz red team.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-18
 - **Elements:** [`receipts`](elements/receipts.md) [`verify`](elements/verify.md)
+
+### [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go)
+The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+- **Language:** Go · **Last push:** 2026-12-18
+- **Elements:** [`receipts`](elements/receipts.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
+
+### [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust)
+The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Rust port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+- **Language:** Rust · **Last push:** 2026-12-19
+- **Elements:** [`receipts`](elements/receipts.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
 
 ### [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts)
 The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. TypeScript port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
-- **Language:** TypeScript · **Last push:** 2026-12-02
+- **Language:** TypeScript · **Last push:** 2026-12-17
 - **Elements:** [`receipts`](elements/receipts.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
 
 ### [algovoi-agent-trust-bench](https://github.com/chopmob-cloud/algovoi-agent-trust-bench)
 Open agentic payment security test suite for x402 agents: adversarial profiles, a client runner, an MCP server and a published coverage map. Provider-neutral, free to use.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-06
 - **Elements:** [`protocols`](elements/protocols.md)
 
 ### [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk)
@@ -381,12 +391,12 @@ Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains
 
 ### [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)
 Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-06
 - **Elements:** [`jcs`](elements/jcs.md) [`rfc9421`](elements/rfc9421.md) [`pqc`](elements/pqc.md) [`receipts`](elements/receipts.md) [`keystone`](elements/keystone.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md) [`gateway`](elements/gateway.md)
 
 ### [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)
 Stateless WAF for A2A agent gateways: payload refusal, per-caller behavioural scoring, object-level authorisation. Apache-2.0.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-13
 - **Elements:** [`protocols`](elements/protocols.md) [`gateway`](elements/gateway.md)
 
 ### [chopmob-cloud](https://github.com/chopmob-cloud/chopmob-cloud)
