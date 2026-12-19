@@ -7,7 +7,7 @@ payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
 | [algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard) | Meta · profile, hub & docs | Python | 2026-12-18 |
-| [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-18 |
+| [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-19 |
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |
 | [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier) | L4 · Verification & audit | Python | 2026-12-02 |
@@ -17,7 +17,7 @@ payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence 
 | [algovoi-pef](https://github.com/chopmob-cloud/algovoi-pef) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform) | L8 · Platform & gateway | Python | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-06 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-19 |
 | [algovoi-receipt-sentinel](https://github.com/chopmob-cloud/algovoi-receipt-sentinel) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-recurr](https://github.com/chopmob-cloud/algovoi-recurr) | L7 · Protocol adapters & integrations | Python | 2026-12-02 |

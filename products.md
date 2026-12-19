@@ -366,7 +366,7 @@ The budget your agent can't raise: human-signed spend mandates with offline-veri
 
 ### [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go)
 The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
-- **Language:** Go · **Last push:** 2026-12-18
+- **Language:** Go · **Last push:** 2026-12-19
 - **Elements:** [`receipts`](elements/receipts.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
 
 ### [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust)
@@ -391,7 +391,7 @@ Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains
 
 ### [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)
 Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-- **Language:** Python · **Last push:** 2026-12-06
+- **Language:** Python · **Last push:** 2026-12-19
 - **Elements:** [`jcs`](elements/jcs.md) [`rfc9421`](elements/rfc9421.md) [`pqc`](elements/pqc.md) [`receipts`](elements/receipts.md) [`keystone`](elements/keystone.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md) [`gateway`](elements/gateway.md)
 
 ### [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)

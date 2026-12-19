@@ -86,7 +86,7 @@
       "name": "algovoi-agent-guard-go",
       "url": "https://github.com/chopmob-cloud/algovoi-agent-guard-go",
       "lang": "Go",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "desc": "The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.",
       "layer": "meta",
       "elements": [
@@ -437,7 +437,7 @@
       "name": "algovoi-product-atlas",
       "url": "https://github.com/chopmob-cloud/algovoi-product-atlas",
       "lang": "Python",
-      "pushed": "2026-12-06",
+      "pushed": "2026-12-19",
       "desc": "Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).",
       "layer": "meta",
       "elements": [
