@@ -2,13 +2,13 @@
 
 One document covering the whole estate: the stack, the products that build it, the subjects it documents, and the surfaces it runs on. Read this first; every other page is a detail of something named here.
 
-*Built 2026-12-19 from live sources — 73 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
+*Built 2026-12-19 from live sources — 74 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
 
 ## At a glance
 
 | | Count | What it is |
 |---|---|---|
-| Products | 73 | Public, live, non-fork repos in the estate |
+| Products | 74 | Public, live, non-fork repos in the estate |
 | Architectural layers | 10 | L0 substrate → L8 platform, plus meta |
 | Shared elements | 12 | The cross-cutting spine every product binds to |
 | Documented subjects | 173 | Pages on the documentation site |
@@ -43,7 +43,7 @@ The overlap is the product: the same canonical bytes, references and receipts se
 | **L6 · Settlement & chain rails (AVM)** | Algorand/Voi settlement, state proofs, bridges, wallet auth | 12 |
 | **L7 · Protocol adapters & integrations** | AP2 / x402 / MPP / A2A adapters and the MCP tool surface | 9 |
 | **L8 · Platform & gateway** | The hosted gateway, pay rail, platform and secure hub | 2 |
-| **Meta · profile, hub & docs** | Organisation profile, hub and documentation repos | 12 |
+| **Meta · profile, hub & docs** | Organisation profile, hub and documentation repos | 13 |
 
 ## The shared elements — what every product binds to
 
@@ -55,10 +55,10 @@ These are the cross-cutting concerns. A product's row in the overlap matrix says
 | Content-addressed references | 10 | Deterministic SHA-256-over-JCS identifiers (action_ref, card_ref, task_ref, artifact_ref, delegation/journey/revocation refs) |
 | RFC 9421 HTTP signatures + RFC 9530 Content-Digest | 12 | HTTP Message Signatures and Content-Digest |
 | Post-quantum cryptography | 11 | ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hybrid |
-| Payment-lifecycle receipt / evidence formats | 22 | payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query |
+| Payment-lifecycle receipt / evidence formats | 23 | payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query |
 | Keystone composition (L2) / Fabric spine | 11 | The Keystone SDK and the algovoi-fabric composition spine: bind authority -> policy -> decision -> delegation -> outcome into one tamper-evident, fail-closed chain |
-| Cross-language conformance / cross-validation | 23 | Signed, byte-for-byte conformance batteries across independent implementations |
-| Offline third-party verification / audit | 31 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
+| Cross-language conformance / cross-validation | 24 | Signed, byte-for-byte conformance batteries across independent implementations |
+| Offline third-party verification / audit | 32 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
 | Key identity / DID / credential binding | 4 | did:key / did:web resolution, key-to-credential binding (RFC 9421), key hygiene / primality soundness, rotation lineage |
 | On-chain settlement / state proofs / bridges (AVM) | 14 | Algorand & Voi mesh settlement receipts argued from state proofs, portable proofpacks, mainnet bridges, consensus blocklist, multi-chain wallet auth |
 | Agent payment protocols (AP2 / ACP / x402 / MPP / A2A) | 18 | Adapters and reference implementations for the agent-payment protocols: AP2 mandates, ACP checkout, x402 paid HTTP, MPP, A2A message/artifact/task refs, MCP tool surface |
@@ -252,12 +252,14 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[algovoi-secure-hub](https://github.com/chopmob-cloud/algovoi-secure-hub)** — Universal substrate-neutral AlgoVoi security and trust hub
   - Elements: `gateway` · Python · last push 2026-12-18
 
-### Meta · profile, hub & docs — 12
+### Meta · profile, hub & docs — 13
 
 - **[.github](https://github.com/chopmob-cloud/.github)** — AlgoVoi organization profile
 - **[algovoi-advisories](https://github.com/chopmob-cloud/algovoi-advisories)** — Public security advisories for AlgoVoi software and services
 - **[algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard)** — The budget your agent can't raise: human-signed spend mandates with offline-verifiable receipts, plus a pluggable AI/human/file/fuzz red team.
   - Elements: `receipts` `verify` · Python · last push 2026-12-18
+- **[algovoi-agent-guard-dotnet](https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. C#/.NET port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+  - Elements: `receipts` `conformance` `verify` · C# · last push 2026-12-19
 - **[algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
   - Elements: `receipts` `conformance` `verify` · Go · last push 2026-12-19
 - **[algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust)** — The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Rust port, byte-conformant with the frozen L1 conformance vectors and the Python reference.

@@ -2,11 +2,12 @@
 
 payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query. Signed, fail-closed, offline-verifiable evidence of a payment decision or outcome.
 
-## Products that touch this element (22)
+## Products that touch this element (23)
 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
 | [algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard) | Meta · profile, hub & docs | Python | 2026-12-18 |
+| [algovoi-agent-guard-dotnet](https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet) | Meta · profile, hub & docs | C# | 2026-12-19 |
 | [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-19 |
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |

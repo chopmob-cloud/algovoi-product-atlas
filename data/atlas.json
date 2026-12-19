@@ -83,6 +83,19 @@
       ]
     },
     {
+      "name": "algovoi-agent-guard-dotnet",
+      "url": "https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet",
+      "lang": "C#",
+      "pushed": "2026-12-19",
+      "desc": "The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. C#/.NET port, byte-conformant with the frozen L1 conformance vectors and the Python reference.",
+      "layer": "meta",
+      "elements": [
+        "receipts",
+        "conformance",
+        "verify"
+      ]
+    },
+    {
       "name": "algovoi-agent-guard-go",
       "url": "https://github.com/chopmob-cloud/algovoi-agent-guard-go",
       "lang": "Go",

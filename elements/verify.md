@@ -2,11 +2,12 @@
 
 Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify.
 
-## Products that touch this element (31)
+## Products that touch this element (32)
 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
 | [algovoi-agent-guard](https://github.com/chopmob-cloud/algovoi-agent-guard) | Meta · profile, hub & docs | Python | 2026-12-18 |
+| [algovoi-agent-guard-dotnet](https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet) | Meta · profile, hub & docs | C# | 2026-12-19 |
 | [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-19 |
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |

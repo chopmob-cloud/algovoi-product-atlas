@@ -1,6 +1,6 @@
 # Product catalogue (by architectural layer)
 
-All 73 public AlgoVoi product repos, 2026-12-19. Descriptions quoted from GitHub.
+All 74 public AlgoVoi product repos, 2026-12-19. Descriptions quoted from GitHub.
 
 Element tags link to the [key elements](README.md#the-key-elements); see [overlap.md](overlap.md) for the full matrix.
 
@@ -347,7 +347,7 @@ Universal substrate-neutral AlgoVoi security and trust hub
 
 ## Meta · profile, hub & docs
 
-12 repos.
+13 repos.
 
 ### [.github](https://github.com/chopmob-cloud/.github)
 AlgoVoi organization profile
@@ -363,6 +363,11 @@ Public security advisories for AlgoVoi software and services
 The budget your agent can't raise: human-signed spend mandates with offline-verifiable receipts, plus a pluggable AI/human/file/fuzz red team.
 - **Language:** Python · **Last push:** 2026-12-18
 - **Elements:** [`receipts`](elements/receipts.md) [`verify`](elements/verify.md)
+
+### [algovoi-agent-guard-dotnet](https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet)
+The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. C#/.NET port, byte-conformant with the frozen L1 conformance vectors and the Python reference.
+- **Language:** C# · **Last push:** 2026-12-19
+- **Elements:** [`receipts`](elements/receipts.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
 
 ### [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go)
 The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts. Go port, byte-conformant with the frozen L1 conformance vectors and the Python reference.

@@ -2,10 +2,11 @@
 
 Signed, byte-for-byte conformance batteries across independent implementations. A planted mutant must fail; the bytes decide, not the prose.
 
-## Products that touch this element (23)
+## Products that touch this element (24)
 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
+| [algovoi-agent-guard-dotnet](https://github.com/chopmob-cloud/algovoi-agent-guard-dotnet) | Meta · profile, hub & docs | C# | 2026-12-19 |
 | [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-19 |
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |
