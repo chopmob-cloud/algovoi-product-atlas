@@ -70,8 +70,21 @@ See also: [`docs-strategy.md`](docs-strategy.md) — the consolidated GitHub × 
 ```bash
 gh repo list chopmob-cloud --limit 200 --json name,description,url,isArchived,isFork,visibility,pushedAt,primaryLanguage > data/repos.snapshot.json
 python scripts/build_atlas.py
+python scripts/build_subjects.py
+python scripts/build_overview.py
 ```
 
 ## Licence
 
 Apache-2.0 (documentation). The products themselves carry their own licences — Apache-2.0 for the open estate, BUSL-1.1 / commercial for the licensed engines; see each repo.
+
+## Related
+
+<!-- related:begin -->
+Part of the AlgoVoi **documentation** category — [browse the documentation category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Adocumentation).
+
+- [`.github`](https://github.com/chopmob-cloud/.github): AlgoVoi organization profile
+- [`algovoi-keystone-sdk`](https://github.com/chopmob-cloud/algovoi-keystone-sdk): Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains and agent passports offline (RFC 8785 JCS + SHA-256).
+- [`chopmob-cloud`](https://github.com/chopmob-cloud/chopmob-cloud): The open substrate for agentic payments. Built so others could use it.
+- [`chopmob-cloud.github.io`](https://github.com/chopmob-cloud/chopmob-cloud.github.io): AlgoVoi substrate hub
+<!-- related:end -->
