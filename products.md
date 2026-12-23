@@ -1,6 +1,6 @@
 # Product catalogue (by architectural layer)
 
-All 74 public AlgoVoi product repos, 2026-12-19. Descriptions quoted from GitHub.
+All 76 public AlgoVoi product repos, 2026-12-23. Descriptions quoted from GitHub.
 
 Element tags link to the [key elements](README.md#the-key-elements); see [overlap.md](overlap.md) for the full matrix.
 
@@ -20,7 +20,7 @@ AlgoVoi agentic-payments substrate -- JCS canonicalisation, action_ref, composit
 
 ### [algovoi-substrate-pqc](https://github.com/chopmob-cloud/algovoi-substrate-pqc)
 AlgoVoi substrate-author layer for JCS+PQC integration — signature_algorithm open-enum convention + cross-implementor byte-anchor convergence proof. Wraps PQClean (via pqcrypto), Anders Rundgren's rfc8785, and the Python Cryptographic Authority. AlgoVoi-authored substrate; underlying primitives credited per Apache-2.0 attribution.
-- **Language:** Python · **Last push:** 2026-12-02
+- **Language:** Python · **Last push:** 2026-12-20
 - **Elements:** [`jcs`](elements/jcs.md) [`pqc`](elements/pqc.md) [`conformance`](elements/conformance.md)
 
 ### [substrate-comparisons](https://github.com/chopmob-cloud/substrate-comparisons)
@@ -157,17 +157,27 @@ AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (
 
 ## L4 · Verification & audit
 
-5 repos.
+7 repos.
 
 ### [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier)
 Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Hosted at verify.algovoi.co.uk, or git-clone for offline auditor use. No AlgoVoi infrastructure trust required.
 - **Language:** Python · **Last push:** 2026-12-02
 - **Elements:** [`jcs`](elements/jcs.md) [`receipts`](elements/receipts.md) [`verify`](elements/verify.md)
 
+### [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)
+Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.
+- **Language:** Python · **Last push:** 2026-12-23
+- **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
+
 ### [algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers)
 Two outside readers for Probity AI's evidence corpora: uncertain-effect (54/54) and request-effect-join (11/11), with the gates that show each check bites. Apache-2.0.
 - **Language:** Python · **Last push:** 2026-12-02
 - **Elements:** [`conformance`](elements/conformance.md) [`verify`](elements/verify.md)
+
+### [algovoi-proofbundle-verifier](https://github.com/chopmob-cloud/algovoi-proofbundle-verifier)
+Independent Go verifier for the proofbundle receipt envelope profile classification cases (v7.0.0: 12/12).
+- **Language:** Go · **Last push:** 2026-12-21
+- **Elements:** [`verify`](elements/verify.md)
 
 ### [algovoi-reseal-verify](https://github.com/chopmob-cloud/algovoi-reseal-verify)
 Open, offline verifier for AlgoVoi Reseal: check post-quantum attestations and triage classical signatures. Don't trust the sealer, verify the bytes. Apache-2.0.
@@ -190,7 +200,7 @@ Don't trust AlgoVoi, verify us: 5-minute offline, post-quantum proof that AlgoVo
 
 ### [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble)
 Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.
-- **Language:** Python · **Last push:** 2026-12-19
+- **Language:** Python · **Last push:** 2026-12-22
 - **Elements:** [`pqc`](elements/pqc.md) [`conformance`](elements/conformance.md)
 
 ### [algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness)

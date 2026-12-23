@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-23",
   "source": "gh repo list chopmob-cloud",
   "products": [
     {
@@ -174,12 +174,25 @@
       "name": "algovoi-bubble",
       "url": "https://github.com/chopmob-cloud/algovoi-bubble",
       "lang": "Python",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-22",
       "desc": "Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.",
       "layer": "conform",
       "elements": [
         "pqc",
         "conformance"
+      ]
+    },
+    {
+      "name": "algovoi-bubble-production",
+      "url": "https://github.com/chopmob-cloud/algovoi-bubble-production",
+      "lang": "Python",
+      "pushed": "2026-12-23",
+      "desc": "Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.",
+      "layer": "verify",
+      "elements": [
+        "pqc",
+        "verify",
+        "keyid"
       ]
     },
     {
@@ -465,6 +478,17 @@
       ]
     },
     {
+      "name": "algovoi-proofbundle-verifier",
+      "url": "https://github.com/chopmob-cloud/algovoi-proofbundle-verifier",
+      "lang": "Go",
+      "pushed": "2026-12-21",
+      "desc": "Independent Go verifier for the proofbundle receipt envelope profile classification cases (v7.0.0: 12/12).",
+      "layer": "verify",
+      "elements": [
+        "verify"
+      ]
+    },
+    {
       "name": "algovoi-receipt-sentinel",
       "url": "https://github.com/chopmob-cloud/algovoi-receipt-sentinel",
       "lang": "Python",
@@ -669,7 +693,7 @@
       "name": "algovoi-substrate-pqc",
       "url": "https://github.com/chopmob-cloud/algovoi-substrate-pqc",
       "lang": "Python",
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-20",
       "desc": "AlgoVoi substrate-author layer for JCS+PQC integration — signature_algorithm open-enum convention + cross-implementor byte-anchor convergence proof. Wraps PQClean (via pqcrypto), Anders Rundgren's rfc8785, and the Python Cryptographic Authority. AlgoVoi-authored substrate; underlying primitives credited per Apache-2.0 attribution.",
       "layer": "substrate",
       "elements": [

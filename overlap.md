@@ -1,6 +1,6 @@
 # Product × key-element overlap matrix
 
-74 products × 12 elements, 2026-12-19. `●` = the product implements or depends on the element (derived from its description/name; see [method](README.md#provenance--method)).
+76 products × 12 elements, 2026-12-23. `●` = the product implements or depends on the element (derived from its description/name; see [method](README.md#provenance--method)).
 
 Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `conformance` · `verify` · `keyid` · `settlement` · `protocols` · `gateway`
 
@@ -34,7 +34,9 @@ Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `c
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | ● | · | · | · | · | ● | ● | ● | · | · | · | · |
 | [AlgoVoi-Keystone-Connectors](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors) | · | · | · | · | · | ● | · | · | · | · | · | · |
 | [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier) | ● | · | · | · | ● | · | · | ● | · | · | · | · |
+| [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production) | · | · | · | ● | · | · | · | ● | ● | · | · | · |
 | [algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers) | · | · | · | · | · | · | ● | ● | · | · | · | · |
+| [algovoi-proofbundle-verifier](https://github.com/chopmob-cloud/algovoi-proofbundle-verifier) | · | · | · | · | · | · | · | ● | · | · | · | · |
 | [algovoi-reseal-verify](https://github.com/chopmob-cloud/algovoi-reseal-verify) | · | · | · | ● | ● | · | · | ● | · | · | · | · |
 | [algovoi-vcs](https://github.com/chopmob-cloud/algovoi-vcs) | · | · | · | ● | ● | · | · | ● | · | · | · | · |
 | [algovoi-verify-it-yourself](https://github.com/chopmob-cloud/algovoi-verify-it-yourself) | · | · | · | ● | · | · | · | ● | · | · | · | · |
@@ -88,12 +90,12 @@ Columns: `jcs` · `refs` · `rfc9421` · `pqc` · `receipts` · `keystone` · `c
 | [JCS canonicalisation (RFC 8785)](elements/jcs.md) | 17 |
 | [Content-addressed references](elements/refs.md) | 10 |
 | [RFC 9421 HTTP signatures + RFC 9530 Content-Digest](elements/rfc9421.md) | 12 |
-| [Post-quantum cryptography](elements/pqc.md) | 11 |
+| [Post-quantum cryptography](elements/pqc.md) | 12 |
 | [Payment-lifecycle receipt / evidence formats](elements/receipts.md) | 23 |
 | [Keystone composition (L2) / Fabric spine](elements/keystone.md) | 11 |
 | [Cross-language conformance / cross-validation](elements/conformance.md) | 24 |
-| [Offline third-party verification / audit](elements/verify.md) | 32 |
-| [Key identity / DID / credential binding](elements/keyid.md) | 4 |
+| [Offline third-party verification / audit](elements/verify.md) | 34 |
+| [Key identity / DID / credential binding](elements/keyid.md) | 5 |
 | [On-chain settlement / state proofs / bridges (AVM)](elements/settlement.md) | 14 |
 | [Agent payment protocols (AP2 / ACP / x402 / MPP / A2A)](elements/protocols.md) | 18 |
 | [Hosted gateway / pay rail / platform adapters](elements/gateway.md) | 11 |

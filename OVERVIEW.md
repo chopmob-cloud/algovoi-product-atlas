@@ -2,13 +2,13 @@
 
 One document covering the whole estate: the stack, the products that build it, the subjects it documents, and the surfaces it runs on. Read this first; every other page is a detail of something named here.
 
-*Built 2026-12-19 from live sources — 74 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
+*Built 2026-12-23 from live sources — 76 public repos, 173 documented subjects, 7 live platform surfaces. Every number below is read from those artefacts at build time, not typed.*
 
 ## At a glance
 
 | | Count | What it is |
 |---|---|---|
-| Products | 74 | Public, live, non-fork repos in the estate |
+| Products | 76 | Public, live, non-fork repos in the estate |
 | Architectural layers | 10 | L0 substrate → L8 platform, plus meta |
 | Shared elements | 12 | The cross-cutting spine every product binds to |
 | Documented subjects | 173 | Pages on the documentation site |
@@ -38,7 +38,7 @@ The overlap is the product: the same canonical bytes, references and receipts se
 | **L1 · Signing & key identity** | RFC 9421 / RFC 9530 signing and verification, key identity | 8 |
 | **L2 · References & receipt formats** | Content-addressed references and payment-lifecycle receipt formats | 11 |
 | **L3 · Keystone composition** | Keystone L2 composition and the fabric spine | 4 |
-| **L4 · Verification & audit** | Offline third-party verification and audit bundles | 5 |
+| **L4 · Verification & audit** | Offline third-party verification and audit bundles | 7 |
 | **L5 · Conformance & cross-validation** | Cross-language conformance batteries across independent implementations | 6 |
 | **L6 · Settlement & chain rails (AVM)** | Algorand/Voi settlement, state proofs, bridges, wallet auth | 12 |
 | **L7 · Protocol adapters & integrations** | AP2 / x402 / MPP / A2A adapters and the MCP tool surface | 9 |
@@ -54,12 +54,12 @@ These are the cross-cutting concerns. A product's row in the overlap matrix says
 | JCS canonicalisation (RFC 8785) | 17 | RFC 8785 JSON Canonicalization Scheme |
 | Content-addressed references | 10 | Deterministic SHA-256-over-JCS identifiers (action_ref, card_ref, task_ref, artifact_ref, delegation/journey/revocation refs) |
 | RFC 9421 HTTP signatures + RFC 9530 Content-Digest | 12 | HTTP Message Signatures and Content-Digest |
-| Post-quantum cryptography | 11 | ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hybrid |
+| Post-quantum cryptography | 12 | ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hybrid |
 | Payment-lifecycle receipt / evidence formats | 23 | payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence Frame (PEF), composite trust-query |
 | Keystone composition (L2) / Fabric spine | 11 | The Keystone SDK and the algovoi-fabric composition spine: bind authority -> policy -> decision -> delegation -> outcome into one tamper-evident, fail-closed chain |
 | Cross-language conformance / cross-validation | 24 | Signed, byte-for-byte conformance batteries across independent implementations |
-| Offline third-party verification / audit | 32 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
-| Key identity / DID / credential binding | 4 | did:key / did:web resolution, key-to-credential binding (RFC 9421), key hygiene / primality soundness, rotation lineage |
+| Offline third-party verification / audit | 34 | Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify |
+| Key identity / DID / credential binding | 5 | did:key / did:web resolution, key-to-credential binding (RFC 9421), key hygiene / primality soundness, rotation lineage |
 | On-chain settlement / state proofs / bridges (AVM) | 14 | Algorand & Voi mesh settlement receipts argued from state proofs, portable proofpacks, mainnet bridges, consensus blocklist, multi-chain wallet auth |
 | Agent payment protocols (AP2 / ACP / x402 / MPP / A2A) | 18 | Adapters and reference implementations for the agent-payment protocols: AP2 mandates, ACP checkout, x402 paid HTTP, MPP, A2A message/artifact/task refs, MCP tool surface |
 | Hosted gateway / pay rail / platform adapters | 11 | The hosted x402 gateway (api.algovoi.co.uk), the pay rail (pay.algovoi.co.uk), the platform, and the ecommerce / marketplace / AI-agent / no-code adapters |
@@ -110,7 +110,7 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[algovoi-substrate](https://github.com/chopmob-cloud/algovoi-substrate)** — AlgoVoi agentic-payments substrate -- JCS canonicalisation, action_ref, composite trust-query, compliance receipts, audit chain. Python + TypeScript reference implementations.
   - Elements: `jcs` `refs` `receipts` `verify` · Python · last push 2026-12-02
 - **[algovoi-substrate-pqc](https://github.com/chopmob-cloud/algovoi-substrate-pqc)** — AlgoVoi substrate-author layer for JCS+PQC integration — signature_algorithm open-enum convention + cross-implementor byte-anchor convergence proof. Wraps PQClean (via pqcrypto), Anders Rundgren's rfc8785, and the Python Cryptographic Authority. AlgoVoi-authored substrate; underlying primitives credited per Apache-2.0 attribution.
-  - Elements: `jcs` `pqc` `conformance` · Python · last push 2026-12-02
+  - Elements: `jcs` `pqc` `conformance` · Python · last push 2026-12-20
 - **[substrate-comparisons](https://github.com/chopmob-cloud/substrate-comparisons)** — A reproducible comparison of substrate methods for agentic-payment records. Names no implementation; the bytes decide.
   - Elements: `jcs` `conformance` · Python · last push 2026-12-02
 
@@ -169,12 +169,16 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[AlgoVoi-Keystone-Connectors](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors)** — AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (Apache-2.0)
   - Elements: `keystone` · Python · last push 2026-12-09
 
-### L4 · Verification & audit — 5
+### L4 · Verification & audit — 7
 
 - **[algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier)** — Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Hosted at verify.algovoi.co.uk, or git-clone for offline auditor use. No AlgoVoi infrastructure trust required.
   - Elements: `jcs` `receipts` `verify` · Python · last push 2026-12-02
+- **[algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)** — Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.
+  - Elements: `pqc` `verify` `keyid` · Python · last push 2026-12-23
 - **[algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers)** — Two outside readers for Probity AI's evidence corpora: uncertain-effect (54/54) and request-effect-join (11/11), with the gates that show each check bites. Apache-2.0.
   - Elements: `conformance` `verify` · Python · last push 2026-12-02
+- **[algovoi-proofbundle-verifier](https://github.com/chopmob-cloud/algovoi-proofbundle-verifier)** — Independent Go verifier for the proofbundle receipt envelope profile classification cases (v7.0.0: 12/12).
+  - Elements: `verify` · Go · last push 2026-12-21
 - **[algovoi-reseal-verify](https://github.com/chopmob-cloud/algovoi-reseal-verify)** — Open, offline verifier for AlgoVoi Reseal: check post-quantum attestations and triage classical signatures. Don't trust the sealer, verify the bytes. Apache-2.0.
   - Elements: `pqc` `receipts` `verify` · Python · last push 2026-12-02
 - **[algovoi-vcs](https://github.com/chopmob-cloud/algovoi-vcs)** — AlgoVoi Verifiable Compliance Suite — public documentation and addon interfaces (StorageBackend, Signer) for the Verifiable Archive engine
@@ -185,7 +189,7 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 ### L5 · Conformance & cross-validation — 6
 
 - **[algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble)** — Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.
-  - Elements: `pqc` `conformance` · Python · last push 2026-12-19
+  - Elements: `pqc` `conformance` · Python · last push 2026-12-22
 - **[algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness)** — AlgoVoi x Crest joint conformance harness (joint-harness-v0). AlgoVoi-authored; Crest contributed a service-trust conformance vector.
   - Elements: `conformance` · Python · last push 2026-12-02
 - **[algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors)** — Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets. Cross-validated across ten independent JCS implementations in ten languages.
@@ -311,9 +315,9 @@ Upstream fix: agent-trust-bench (single source of truth for the profile count, s
 
 ## Provenance
 
-- Repo inventory: `gh repo list chopmob-cloud`, snapshot refreshed 2026-12-19 (`data/repos.snapshot.json`).
-- Product and element counts: `scripts/build_atlas.py` over that snapshot (2026-12-19).
-- Subject list and group coverage: `scripts/build_subjects.py` against the live `https://docs.algovoi.co.uk/llms.txt` and the site's `docs.json` navigation (2026-12-19).
+- Repo inventory: `gh repo list chopmob-cloud`, snapshot refreshed 2026-12-23 (`data/repos.snapshot.json`).
+- Product and element counts: `scripts/build_atlas.py` over that snapshot (2026-12-23).
+- Subject list and group coverage: `scripts/build_subjects.py` against the live `https://docs.algovoi.co.uk/llms.txt` and the site's `docs.json` navigation (2026-12-23).
 - Platform statuses: `scripts/probe_platforms.py`, HTTP probed 2026-12-06 (`data/platforms.json`).
 - The product→element overlap is **derived** from each repo's name and GitHub description by transparent keyword rules plus curated overrides. It is a map, not a conformance claim: verify the specific repo before relying on a cell.
 - Counts of chains, protocols and tools are **not** restated here. The documentation pages that own those numbers state them, and this document links to those pages, because a number restated in two places drifts.
