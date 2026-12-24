@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "source": "gh repo list chopmob-cloud",
   "products": [
     {
@@ -174,7 +174,7 @@
       "name": "algovoi-bubble",
       "url": "https://github.com/chopmob-cloud/algovoi-bubble",
       "lang": "Python",
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-24",
       "desc": "Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.",
       "layer": "conform",
       "elements": [
@@ -188,6 +188,19 @@
       "lang": "Python",
       "pushed": "2026-12-23",
       "desc": "Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.",
+      "layer": "verify",
+      "elements": [
+        "pqc",
+        "verify",
+        "keyid"
+      ]
+    },
+    {
+      "name": "algovoi-bubble-production-ts",
+      "url": "https://github.com/chopmob-cloud/algovoi-bubble-production-ts",
+      "lang": "TypeScript",
+      "pushed": "2026-12-24",
+      "desc": "Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.0 primitives.",
       "layer": "verify",
       "elements": [
         "pqc",
@@ -463,7 +476,7 @@
       "name": "algovoi-product-atlas",
       "url": "https://github.com/chopmob-cloud/algovoi-product-atlas",
       "lang": "Python",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-23",
       "desc": "Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).",
       "layer": "meta",
       "elements": [

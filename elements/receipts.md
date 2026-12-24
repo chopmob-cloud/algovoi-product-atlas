@@ -18,7 +18,7 @@ payment-mandate, settlement-attestation, refund, cancellation, Payment Evidence 
 | [algovoi-pef](https://github.com/chopmob-cloud/algovoi-pef) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform) | L8 · Platform & gateway | Python | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-19 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-23 |
 | [algovoi-receipt-sentinel](https://github.com/chopmob-cloud/algovoi-receipt-sentinel) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-recurr](https://github.com/chopmob-cloud/algovoi-recurr) | L7 · Protocol adapters & integrations | Python | 2026-12-02 |

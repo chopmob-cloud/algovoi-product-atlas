@@ -85,6 +85,7 @@ LAYER_MAP = {
     "algovoi-consensus-blocklist":"settlement", "algovoi-multi-chain-wallet-auth":"settlement",
     "algovoi-bubble":"conform",
     "algovoi-bubble-production":"verify",
+    "algovoi-bubble-production-ts":"verify",
     "algovoi-proofbundle-verifier":"verify",
     "AlgoVoi-Platform-Adapters":"protocols", "AlgoVoi-MCP-Server":"protocols",
     "algovoi-a2a-glink":"protocols", "algovoi-compliance-gate-a2a":"protocols",
@@ -139,6 +140,7 @@ OVERRIDES = {
     # "self-verifying" wording does not pull it into the offline-audit element family.
     "algovoi-bubble": ["pqc","conformance"],
     "algovoi-bubble-production": ["pqc","verify","keyid"],
+    "algovoi-bubble-production-ts": ["pqc","verify","keyid"],
     "algovoi-proofbundle-verifier": ["verify"],
 }
 

@@ -1,6 +1,6 @@
 # Product catalogue (by architectural layer)
 
-All 76 public AlgoVoi product repos, 2026-12-23. Descriptions quoted from GitHub.
+All 77 public AlgoVoi product repos, 2026-12-24. Descriptions quoted from GitHub.
 
 Element tags link to the [key elements](README.md#the-key-elements); see [overlap.md](overlap.md) for the full matrix.
 
@@ -157,7 +157,7 @@ AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (
 
 ## L4 · Verification & audit
 
-7 repos.
+8 repos.
 
 ### [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier)
 Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Hosted at verify.algovoi.co.uk, or git-clone for offline auditor use. No AlgoVoi infrastructure trust required.
@@ -167,6 +167,11 @@ Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Ho
 ### [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)
 Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.
 - **Language:** Python · **Last push:** 2026-12-23
+- **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
+
+### [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts)
+Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.0 primitives.
+- **Language:** TypeScript · **Last push:** 2026-12-24
 - **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
 
 ### [algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers)
@@ -200,7 +205,7 @@ Don't trust AlgoVoi, verify us: 5-minute offline, post-quantum proof that AlgoVo
 
 ### [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble)
 Bubble: self-verifying seals that merge, compound, and can be permanently destroyed. PQC sandbox reference framework — implementation, tests, conformance vectors, NIST CAVP KAT fixtures, mutation harness, evidence logs.
-- **Language:** Python · **Last push:** 2026-12-22
+- **Language:** Python · **Last push:** 2026-12-24
 - **Elements:** [`pqc`](elements/pqc.md) [`conformance`](elements/conformance.md)
 
 ### [algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness)
@@ -406,7 +411,7 @@ Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains
 
 ### [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)
 Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-- **Language:** Python · **Last push:** 2026-12-19
+- **Language:** Python · **Last push:** 2026-12-23
 - **Elements:** [`jcs`](elements/jcs.md) [`rfc9421`](elements/rfc9421.md) [`pqc`](elements/pqc.md) [`receipts`](elements/receipts.md) [`keystone`](elements/keystone.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md) [`gateway`](elements/gateway.md)
 
 ### [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)
