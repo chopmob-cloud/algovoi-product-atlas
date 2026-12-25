@@ -20,7 +20,7 @@ Signed, byte-for-byte conformance batteries across independent implementations. 
 | [algovoi-keyhygiene-conformance](https://github.com/chopmob-cloud/algovoi-keyhygiene-conformance) | L0 · Substrate & canonicalisation | Python | 2026-12-02 |
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-25 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-rfc9421-conformance](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
 | [algovoi-rfc9421-verifier-go](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-go) | L1 · Signing & key identity | Go | 2026-12-02 |

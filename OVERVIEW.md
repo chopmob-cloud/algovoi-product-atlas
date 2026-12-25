@@ -173,11 +173,11 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 
 - **[algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier)** — Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Hosted at verify.algovoi.co.uk, or git-clone for offline auditor use. No AlgoVoi infrastructure trust required.
   - Elements: `jcs` `receipts` `verify` · Python · last push 2026-12-02
-- **[algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)** — Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.
+- **[algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)** — Additive post-v1 production control overlays for AlgoVoi Bubble. Python reference bound to the frozen algovoi-bubble v1.0.1 primitives.
   - Elements: `pqc` `verify` `keyid` · Python · last push 2026-12-25
 - **[algovoi-bubble-production-go](https://github.com/chopmob-cloud/algovoi-bubble-production-go)** — Additive post-v1 production control overlays for AlgoVoi Bubble. Go port bound to the frozen algovoi-bubble v1.0.1 primitives.
   - Elements: `pqc` `verify` `keyid` · Go · last push 2026-12-25
-- **[algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts)** — Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.0 primitives.
+- **[algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts)** — Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.1 primitives.
   - Elements: `pqc` `verify` `keyid` · TypeScript · last push 2026-12-25
 - **[algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers)** — Two outside readers for Probity AI's evidence corpora: uncertain-effect (54/54) and request-effect-join (11/11), with the gates that show each check bites. Apache-2.0.
   - Elements: `conformance` `verify` · Python · last push 2026-12-02
@@ -279,7 +279,7 @@ Every public product, grouped by the layer it sits in. Descriptions are quoted f
 - **[algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk)** — Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains and agent passports offline (RFC 8785 JCS + SHA-256).
   - Elements: `jcs` `keystone` `verify` · — · last push 2026-12-02
 - **[algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)** — Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-  - Elements: `jcs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `gateway` · Python · last push 2026-12-24
+  - Elements: `jcs` `rfc9421` `pqc` `receipts` `keystone` `conformance` `verify` `gateway` · Python · last push 2026-12-25
 - **[algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)** — Stateless WAF for A2A agent gateways: payload refusal, per-caller behavioural scoring, object-level authorisation. Apache-2.0.
   - Elements: `protocols` `gateway` · Python · last push 2026-12-24
 - **[chopmob-cloud](https://github.com/chopmob-cloud/chopmob-cloud)** — The open substrate for agentic payments. Built so others could use it.

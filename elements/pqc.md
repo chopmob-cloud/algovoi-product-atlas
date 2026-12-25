@@ -13,7 +13,7 @@ ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hyb
 | [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts) | L4 · Verification & audit | TypeScript | 2026-12-25 |
 | [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric) | L3 · Keystone composition (flagship) | Python | 2026-12-18 |
 | [algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform) | L8 · Platform & gateway | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-25 |
 | [algovoi-reseal-verify](https://github.com/chopmob-cloud/algovoi-reseal-verify) | L4 · Verification & audit | Python | 2026-12-02 |
 | [algovoi-substrate-pqc](https://github.com/chopmob-cloud/algovoi-substrate-pqc) | L0 · Substrate & canonicalisation | Python | 2026-12-20 |
 | [algovoi-vcs](https://github.com/chopmob-cloud/algovoi-vcs) | L4 · Verification & audit | Python | 2026-12-02 |

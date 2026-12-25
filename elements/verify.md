@@ -23,7 +23,7 @@ Standalone verifiers and audit bundles a relying party can run with no AlgoVoi s
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | Meta · profile, hub & docs | — | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-25 |
 | [algovoi-proofbundle-verifier](https://github.com/chopmob-cloud/algovoi-proofbundle-verifier) | L4 · Verification & audit | Go | 2026-12-21 |
 | [algovoi-receipt-sentinel](https://github.com/chopmob-cloud/algovoi-receipt-sentinel) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |

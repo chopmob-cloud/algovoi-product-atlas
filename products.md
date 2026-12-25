@@ -165,7 +165,7 @@ Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Ho
 - **Elements:** [`jcs`](elements/jcs.md) [`receipts`](elements/receipts.md) [`verify`](elements/verify.md)
 
 ### [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production)
-Post-v1 production overlays for AlgoVoi Bubble: profile validation, PKI, HSM/KMS signers, broker, witness, and Stage 6 shadow-pilot scaffolding.
+Additive post-v1 production control overlays for AlgoVoi Bubble. Python reference bound to the frozen algovoi-bubble v1.0.1 primitives.
 - **Language:** Python · **Last push:** 2026-12-25
 - **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
 
@@ -175,7 +175,7 @@ Additive post-v1 production control overlays for AlgoVoi Bubble. Go port bound t
 - **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
 
 ### [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts)
-Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.0 primitives.
+Additive post-v1 production control overlays for AlgoVoi Bubble. TypeScript port bound to the frozen algovoi-bubble v1.0.1 primitives.
 - **Language:** TypeScript · **Last push:** 2026-12-25
 - **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
 
@@ -416,7 +416,7 @@ Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains
 
 ### [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas)
 Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements (JCS, RFC 9421, PQC, receipts, Keystone/Fabric, conformance, verification, settlement, protocols, gateway).
-- **Language:** Python · **Last push:** 2026-12-24
+- **Language:** Python · **Last push:** 2026-12-25
 - **Elements:** [`jcs`](elements/jcs.md) [`rfc9421`](elements/rfc9421.md) [`pqc`](elements/pqc.md) [`receipts`](elements/receipts.md) [`keystone`](elements/keystone.md) [`conformance`](elements/conformance.md) [`verify`](elements/verify.md) [`gateway`](elements/gateway.md)
 
 ### [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf)

@@ -13,7 +13,7 @@ The Keystone SDK and the algovoi-fabric composition spine: bind authority -> pol
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [AlgoVoi-Keystone-Connectors](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors) | L3 · Keystone composition (flagship) | Python | 2026-12-09 |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | Meta · profile, hub & docs | — | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-25 |
 | [algovoi-revocation-ref](https://github.com/chopmob-cloud/algovoi-revocation-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-ube](https://github.com/chopmob-cloud/algovoi-ube) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
 | [avm-ac2](https://github.com/chopmob-cloud/avm-ac2) | L6 · Settlement & chain rails (AVM) | Python | 2026-12-02 |

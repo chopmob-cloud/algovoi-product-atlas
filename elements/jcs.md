@@ -18,7 +18,7 @@ RFC 8785 JSON Canonicalization Scheme. One deterministic byte form for a JSON ob
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | Meta · profile, hub & docs | — | 2026-12-02 |
 | [algovoi-pef](https://github.com/chopmob-cloud/algovoi-pef) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-25 |
 | [algovoi-revocation-ref](https://github.com/chopmob-cloud/algovoi-revocation-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-substrate](https://github.com/chopmob-cloud/algovoi-substrate) | L0 · Substrate & canonicalisation | Python | 2026-12-02 |
 | [algovoi-substrate-pqc](https://github.com/chopmob-cloud/algovoi-substrate-pqc) | L0 · Substrate & canonicalisation | Python | 2026-12-20 |
