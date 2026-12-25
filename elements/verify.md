@@ -2,7 +2,7 @@
 
 Standalone verifiers and audit bundles a relying party can run with no AlgoVoi service in the loop: verify.algovoi.co.uk, verify-it-yourself, evidence readers, reseal-verify.
 
-## Products that touch this element (35)
+## Products that touch this element (36)
 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
@@ -12,8 +12,9 @@ Standalone verifiers and audit bundles a relying party can run with no AlgoVoi s
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |
 | [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier) | L4 · Verification & audit | Python | 2026-12-02 |
-| [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production) | L4 · Verification & audit | Python | 2026-12-23 |
-| [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts) | L4 · Verification & audit | TypeScript | 2026-12-24 |
+| [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production) | L4 · Verification & audit | Python | 2026-12-25 |
+| [algovoi-bubble-production-go](https://github.com/chopmob-cloud/algovoi-bubble-production-go) | L4 · Verification & audit | Go | 2026-12-25 |
+| [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts) | L4 · Verification & audit | TypeScript | 2026-12-25 |
 | [algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers) | L4 · Verification & audit | Python | 2026-12-02 |
 | [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric) | L3 · Keystone composition (flagship) | Python | 2026-12-18 |
 | [algovoi-journey-ref](https://github.com/chopmob-cloud/algovoi-journey-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
@@ -22,7 +23,7 @@ Standalone verifiers and audit bundles a relying party can run with no AlgoVoi s
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-keystone-sdk](https://github.com/chopmob-cloud/algovoi-keystone-sdk) | Meta · profile, hub & docs | — | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-23 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
 | [algovoi-proofbundle-verifier](https://github.com/chopmob-cloud/algovoi-proofbundle-verifier) | L4 · Verification & audit | Go | 2026-12-21 |
 | [algovoi-receipt-sentinel](https://github.com/chopmob-cloud/algovoi-receipt-sentinel) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |

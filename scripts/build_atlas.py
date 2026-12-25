@@ -86,6 +86,7 @@ LAYER_MAP = {
     "algovoi-bubble":"conform",
     "algovoi-bubble-production":"verify",
     "algovoi-bubble-production-ts":"verify",
+    "algovoi-bubble-production-go":"verify",
     "algovoi-proofbundle-verifier":"verify",
     "AlgoVoi-Platform-Adapters":"protocols", "AlgoVoi-MCP-Server":"protocols",
     "algovoi-a2a-glink":"protocols", "algovoi-compliance-gate-a2a":"protocols",
@@ -141,6 +142,7 @@ OVERRIDES = {
     "algovoi-bubble": ["pqc","conformance"],
     "algovoi-bubble-production": ["pqc","verify","keyid"],
     "algovoi-bubble-production-ts": ["pqc","verify","keyid"],
+    "algovoi-bubble-production-go": ["pqc","verify","keyid"],
     "algovoi-proofbundle-verifier": ["verify"],
 }
 

@@ -10,7 +10,7 @@ Signed, byte-for-byte conformance batteries across independent implementations. 
 | [algovoi-agent-guard-go](https://github.com/chopmob-cloud/algovoi-agent-guard-go) | Meta · profile, hub & docs | Go | 2026-12-19 |
 | [algovoi-agent-guard-rust](https://github.com/chopmob-cloud/algovoi-agent-guard-rust) | Meta · profile, hub & docs | Rust | 2026-12-19 |
 | [algovoi-agent-guard-ts](https://github.com/chopmob-cloud/algovoi-agent-guard-ts) | Meta · profile, hub & docs | TypeScript | 2026-12-17 |
-| [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble) | L5 · Conformance & cross-validation | Python | 2026-12-24 |
+| [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble) | L5 · Conformance & cross-validation | Python | 2026-12-25 |
 | [algovoi-crest-joint-harness](https://github.com/chopmob-cloud/algovoi-crest-joint-harness) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
 | [algovoi-delegation-ref](https://github.com/chopmob-cloud/algovoi-delegation-ref) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-evidence-readers](https://github.com/chopmob-cloud/algovoi-evidence-readers) | L4 · Verification & audit | Python | 2026-12-02 |
@@ -20,7 +20,7 @@ Signed, byte-for-byte conformance batteries across independent implementations. 
 | [algovoi-keyhygiene-conformance](https://github.com/chopmob-cloud/algovoi-keyhygiene-conformance) | L0 · Substrate & canonicalisation | Python | 2026-12-02 |
 | [algovoi-keystone-alias](https://github.com/chopmob-cloud/algovoi-keystone-alias) | L3 · Keystone composition (flagship) | Python | 2026-12-02 |
 | [algovoi-probityai](https://github.com/chopmob-cloud/algovoi-probityai) | L2 · References & receipt formats | Python | 2026-12-02 |
-| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-23 |
+| [algovoi-product-atlas](https://github.com/chopmob-cloud/algovoi-product-atlas) | Meta · profile, hub & docs | Python | 2026-12-24 |
 | [algovoi-receipt-verifier](https://github.com/chopmob-cloud/algovoi-receipt-verifier) | L2 · References & receipt formats | Python | 2026-12-02 |
 | [algovoi-rfc9421-conformance](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
 | [algovoi-rfc9421-verifier-go](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-go) | L1 · Signing & key identity | Go | 2026-12-02 |

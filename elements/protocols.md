@@ -21,7 +21,7 @@ Adapters and reference implementations for the agent-payment protocols: AP2 mand
 | [AlgoVoi-Platform-Adapters](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters) | L7 · Protocol adapters & integrations | Python | 2026-12-02 |
 | [algovoi-reference-agent](https://github.com/chopmob-cloud/algovoi-reference-agent) | L7 · Protocol adapters & integrations | Python | 2026-12-06 |
 | [algovoi-rfc9421-a2a](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a) | L1 · Signing & key identity | Python | 2026-12-02 |
-| [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf) | Meta · profile, hub & docs | Python | 2026-12-13 |
+| [algovoi-waf](https://github.com/chopmob-cloud/algovoi-waf) | Meta · profile, hub & docs | Python | 2026-12-24 |
 | [ap2-pq-conformance](https://github.com/chopmob-cloud/ap2-pq-conformance) | L5 · Conformance & cross-validation | Python | 2026-12-02 |
 | [elizaos-plugin-algovoi](https://github.com/chopmob-cloud/elizaos-plugin-algovoi) | L7 · Protocol adapters & integrations | TypeScript | 2026-12-02 |
 
