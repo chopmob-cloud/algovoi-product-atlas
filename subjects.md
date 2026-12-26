@@ -1,6 +1,6 @@
 # Subject index — every documented AlgoVoi subject
 
-Derived from the live docs corpus at [docs.algovoi.co.uk](https://docs.algovoi.co.uk) on 2026-12-25: **173 subjects** across **12 groups**.
+Derived from the live docs corpus at [docs.algovoi.co.uk](https://docs.algovoi.co.uk) on 2026-12-26: **173 subjects** across **12 groups**.
 
 Each row is a documented subject and where to read it. For *which products implement a subject*, use [`overlap.md`](overlap.md); for *products by layer*, see [`products.md`](products.md).
 

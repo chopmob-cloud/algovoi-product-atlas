@@ -2,7 +2,7 @@
 
 ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hybrid. The substrate-author layer and the licensed AV-VCS engine; classical path stays usable when PQ is absent.
 
-## Products that touch this element (14)
+## Products that touch this element (15)
 
 | Product | Layer | Language | Last push |
 |---|---|---|---|
@@ -10,6 +10,7 @@ ML-DSA / ML-KEM (NIST FIPS 203/204) and Falcon-1024 (FIPS 206), classical+PQ hyb
 | [algovoi-bubble](https://github.com/chopmob-cloud/algovoi-bubble) | L5 · Conformance & cross-validation | Python | 2026-12-25 |
 | [algovoi-bubble-production](https://github.com/chopmob-cloud/algovoi-bubble-production) | L4 · Verification & audit | Python | 2026-12-25 |
 | [algovoi-bubble-production-go](https://github.com/chopmob-cloud/algovoi-bubble-production-go) | L4 · Verification & audit | Go | 2026-12-25 |
+| [algovoi-bubble-production-rust](https://github.com/chopmob-cloud/algovoi-bubble-production-rust) | L4 · Verification & audit | Rust | 2026-12-26 |
 | [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts) | L4 · Verification & audit | TypeScript | 2026-12-25 |
 | [algovoi-fabric](https://github.com/chopmob-cloud/algovoi-fabric) | L3 · Keystone composition (flagship) | Python | 2026-12-18 |
 | [algovoi-platform](https://github.com/chopmob-cloud/algovoi-platform) | L8 · Platform & gateway | Python | 2026-12-02 |

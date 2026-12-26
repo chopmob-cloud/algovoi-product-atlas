@@ -1,6 +1,6 @@
 # Product catalogue (by architectural layer)
 
-All 78 public AlgoVoi product repos, 2026-12-25. Descriptions quoted from GitHub.
+All 79 public AlgoVoi product repos, 2026-12-26. Descriptions quoted from GitHub.
 
 Element tags link to the [key elements](README.md#the-key-elements); see [overlap.md](overlap.md) for the full matrix.
 
@@ -157,7 +157,7 @@ AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (
 
 ## L4 · Verification & audit
 
-9 repos.
+10 repos.
 
 ### [algovoi-audit-verifier](https://github.com/chopmob-cloud/algovoi-audit-verifier)
 Standalone reference verifier for AlgoVoi selective-disclosure audit bundles. Hosted at verify.algovoi.co.uk, or git-clone for offline auditor use. No AlgoVoi infrastructure trust required.
@@ -172,6 +172,11 @@ Additive post-v1 production control overlays for AlgoVoi Bubble. Python referenc
 ### [algovoi-bubble-production-go](https://github.com/chopmob-cloud/algovoi-bubble-production-go)
 Additive post-v1 production control overlays for AlgoVoi Bubble. Go port bound to the frozen algovoi-bubble v1.0.1 primitives.
 - **Language:** Go · **Last push:** 2026-12-25
+- **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
+
+### [algovoi-bubble-production-rust](https://github.com/chopmob-cloud/algovoi-bubble-production-rust)
+Additive post-v1 production control overlays for AlgoVoi Bubble. Rust port bound to the frozen algovoi-bubble v1.0.1 primitives.
+- **Language:** Rust · **Last push:** 2026-12-26
 - **Elements:** [`pqc`](elements/pqc.md) [`verify`](elements/verify.md) [`keyid`](elements/keyid.md)
 
 ### [algovoi-bubble-production-ts](https://github.com/chopmob-cloud/algovoi-bubble-production-ts)

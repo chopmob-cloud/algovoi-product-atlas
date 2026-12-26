@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "gh repo list chopmob-cloud",
   "products": [
     {
@@ -201,6 +201,19 @@
       "lang": "Go",
       "pushed": "2026-12-25",
       "desc": "Additive post-v1 production control overlays for AlgoVoi Bubble. Go port bound to the frozen algovoi-bubble v1.0.1 primitives.",
+      "layer": "verify",
+      "elements": [
+        "pqc",
+        "verify",
+        "keyid"
+      ]
+    },
+    {
+      "name": "algovoi-bubble-production-rust",
+      "url": "https://github.com/chopmob-cloud/algovoi-bubble-production-rust",
+      "lang": "Rust",
+      "pushed": "2026-12-26",
+      "desc": "Additive post-v1 production control overlays for AlgoVoi Bubble. Rust port bound to the frozen algovoi-bubble v1.0.1 primitives.",
       "layer": "verify",
       "elements": [
         "pqc",
